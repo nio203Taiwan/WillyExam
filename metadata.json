@@ -1,0 +1,5 @@
+{
+  "name": "Materials Science Exam Prep",
+  "description": "A simulation exam app for Materials Science and Metallurgy using the provided 100-question bank, featuring immediate feedback and Gemini AI integration for wrong answers.",
+  "requestFramePermissions": []
+}
