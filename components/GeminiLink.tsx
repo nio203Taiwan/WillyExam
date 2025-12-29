@@ -3,10 +3,10 @@ import { GEMINI_GEM_URL } from '../constants';
 import { Bot, ExternalLink } from 'lucide-react';
 
 interface GeminiLinkProps {
-  questionContext: string;
+  // Removed unused prop
 }
 
-const GeminiLink: React.FC<GeminiLinkProps> = ({ questionContext }) => {
+const GeminiLink: React.FC<GeminiLinkProps> = () => {
   return (
     <div className="mt-6 p-4 bg-indigo-50 border border-indigo-100 rounded-lg shadow-sm">
       <div className="flex items-start space-x-3">
